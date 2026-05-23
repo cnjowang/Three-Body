@@ -1,0 +1,6 @@
+{
+  "name": "Three-Body Physics Simulation",
+  "description": "An interactive, high-fidelity chaotic three-body physics simulator featuring Runge-Kutta 4th order (RK4) integration, famous orbital presets, live telemetry, and trajectory controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
